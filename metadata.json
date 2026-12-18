@@ -1,0 +1,6 @@
+{
+  "name": "Kanemichi",
+  "description": "詳細な支払い計画と日々の支出・クレカ上限を管理し、完全完済を目指すためのアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
